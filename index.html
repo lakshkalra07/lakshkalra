@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- --------- UNICONS (ICON LIBRARY) ---------- -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+    <!-- --------- YOUR CSS STYLESHEET ---------- -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- --------- FAVICON ---------- -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <title>Laksh Kalra | Full Stack Developer</title>
+</head>
+<body>
+   <div class="container">
+    <!-- --------------- HEADER --------------- -->
+      <nav id="header">
+        <div class="nav-logo">
+            <p class="nav-name">Laksh Kalra</p>
+        </div>
+        <div class="nav-menu" id="myNavMenu">`
+            <ul class="nav_menu_list">
+                <li class="nav_list">
+                    <a href="#home" class="nav-link active-link">Home</a>
+                    <div class="circle"></div>
+                </li>
+                <li class="nav_list">
+                    <a href="#about" class="nav-link">About</a>
+                    <div class="circle"></div>
+                </li>
+                <li class="nav_list">
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <div class="circle"></div>
+                </li>
+                <li class="nav_list">
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <div class="circle"></div>
+                </li>
+            </ul>
+        </div>
+        <div class="nav-button">
+            <a href="Laksh_Kalra_CV.pdf" download>
+                <button class="btn"><b>Download CV</b></button>
+            </a>
+        </div>
+        <div class="nav-menu-btn">
+            <i class="uil uil-bars" onclick="myMenuFunction()"></i>
+        </div>
+      </nav>
+
+
+    <!-- -------------- MAIN ---------------- -->
+    <main class="wrapper">
+       <!-- -------------- FEATURED BOX (HOME) ---------------- -->
+       <section class="featured-box" id="home">
+          <div class="featured-text">
+            <div class="featured-text-card">
+                <span><b>Laksh Kalra</b></span>
+            </div>
+            <div class="featured-name">
+                <p><span class="typedText"></span></p>
+            </div>
+            <div class="featured-text-info">
+                <p>An experienced full-stack developer focused on creating robust, scalable, and user-friendly web applications.</p>
+            </div>
+            <div class="featured-text-btn">
+                <a href="#contact"><button class="btn blue-btn"><b>Contact Me</b></button></a>
+            </div>
+            <div class="social_icons">
+                <div class="icon"><a href="https://www.instagram.com/laksh_kalra07/" target="_blank"><i class="uil uil-instagram"></i></a></div>
+                <div class="icon"><a href="https://www.linkedin.com/in/laksh-kalra-2115962a5/" target="_blank"><i class="uil uil-linkedin-alt"></i></a></div>
+                <div class="icon"><a href="https://github.com/lakshkalra07" target="_blank"><i class="uil uil-github-alt"></i></a></div>
+            </div>
+          </div>
+          
+          <div class="scroll-icon-box">
+            <a href="#about" class="scroll-btn">
+                <i class="uil uil-mouse-alt"></i>
+                <p>Scroll Down</p>
+            </a>
+          </div>
+       </section>
+
+       <!-- -------------- ABOUT SECTION ---------------- -->
+       <section class="section" id="about">
+          <div class="top-header">
+            <h1>About Me</h1>
+          </div>
+          <div class="row">
+            <div class="col">
+                <div class="about-info">
+                    <h3>My Introduction</h3>
+                    <p>I am a passionate Full Stack Developer with a strong foundation in both front-end and back-end technologies. My expertise lies in building dynamic and responsive web applications from the ground up. I thrive on solving complex problems and am dedicated to writing clean, efficient, and maintainable code. My goal is to leverage technology to build innovative solutions that provide real-world value.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="skills-box">
+                    <div class="skills-header">
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span><b>HTML5</b></span>
+                        <span><b>CSS3</b></span>
+                        <span><b>JavaScript (ES6+)</b></span>
+                        <span><b>React.js</b></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skills-header">
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span><b>Node.js</b></span>
+                        <span><b>Express.js</b></span>
+                        <span><b>Python</b></span>
+                        <span><b>Django</b></span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skills-header">
+                        <h3>Databases & Tools</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span><b>MongoDB</b></span>
+                        <span><b>PostgreSQL</b></span>
+                        <span><b>Git & GitHub</b></span>
+                        <span><b>Docker</b></span>
+                    </div>
+                </div>
+            </div>
+          </div>
+       </section>
+
+       <!-- -------------- PROJECTS SECTION ---------------- -->
+       <section class="section" id="projects">
+          <div class="top-header">
+              <h1>Projects</h1>
+          </div>
+          <div class="project-container">
+            <div class="project-box">
+                <i class="uil uil-briefcase-alt"></i>
+                <h3>Completed</h3>
+                <label><b>15+ Finished Projects</b></label>
+            </div>
+            <div class="project-box">
+                <i class="uil uil-users-alt"></i>
+                <h3>Clients</h3>
+                <label><b>10+ Happy Clients</b></label>
+            </div>
+            <div class="project-box">
+                <i class="uil uil-award"></i>
+                <h3>Experience</h3>
+                <label><b>3+ Years in the field</b></label>
+            </div>
+          </div>
+       </section>
+
+       <!-- -------------- CONTACT SECTION ---------------- -->
+       <section class="section" id="contact">
+          <div class="top-header">
+            <h1>Get In Touch</h1>
+            <span>I'm currently available for freelance work and new opportunities.</span>
+          </div>
+          <div class="row">
+             <div class="col">
+                <div class="contact-info">
+                    <h2>Contact Me <i class="uil uil-corner-right-down"></i></h2>
+                    <!-- The button has been replaced with a standard mailto link -->
+                    <p><i class="uil uil-envelope"></i> Email: <a href="mailto:lakshkalra9@gmail.com" style="color: var(--body-color); text-decoration: underline;">lakshkalra9@gmail.com</a></p>
+                    <p><i class="uil uil-phone"></i> Phone: +918561956711</p>
+                </div>
+             </div>
+             <div class="col">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="54a34215-7ff7-4847-bd8f-62192c90065d">
+                    <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                    <div class="form-control">
+                        <div class="form-inputs">
+                            <input type="text" class="input-field" placeholder="Name" name="name" required>
+                            <input type="email" class="input-field" placeholder="Email" name="email" required>
+                        </div>
+                        <div class="text-area">
+                            <textarea placeholder="Message" name="message" required></textarea>
+                        </div>
+                        <div class="form-button">
+                            <button type="submit" class="btn"><b>Send</b> <i class="uil uil-message"></i></button>
+                        </div>
+                    </div>
+                </form>
+             </div>
+          </div>
+       </section>
+    </main>
+
+
+    <!-- --------------- FOOTER --------------- -->
+    <footer>
+        <div class="top-footer">
+            <p><b>Laksh Kalra</b></p>
+        </div>
+        <div class="middle-footer">
+            <ul class="footer-menu">
+                <li class="footer_menu_list"><a href="#home">Home</a></li>
+                <li class="footer_menu_list"><a href="#about">About</a></li>
+                <li class="footer_menu_list"><a href="#projects">Projects</a></li>
+                <li class="footer_menu_list"><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-social-icons">
+            <div class="icon"><a href="https://www.instagram.com/laksh_kalra07/" target="_blank"><i class="uil uil-instagram"></i></a></div>
+            <div class="icon"><a href="https://www.linkedin.com/in/laksh-kalra-2115962a5/" target="_blank"><i class="uil uil-linkedin-alt"></i></a></div>
+            <div class="icon"><a href="https://github.com/lakshkalra07" target="_blank"><i class="uil uil-github-alt"></i></a></div>
+        </div>
+        <div class="bottom-footer">
+            <p><b>Copyright &copy; <a href="https://github.com/lakshkalra07" target="_blank" style="text-decoration: none;">Laksh Kalra</a> - All rights reserved</b></p>
+        </div>
+    </footer>
+
+    </div>
+
+    <!-- ----- TYPING JS LINK ----- -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <!-- ----- SCROLL REVEAL JS LINK----- -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- ----- MAIN JS ----- -->
+    <script src="script.js"></script>
+</body>
+</html>

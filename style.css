@@ -1,0 +1,629 @@
+/* ----- POPPINS FONT Link ----- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ----- VARIABLES ----- */
+:root{
+    /* Theme Colors */
+    --body-color: rgb(22, 17, 17); /* Black */
+    --primary-color: rgb(243, 239, 8); /* Yellow */
+    --primary-color-hover: rgb(218, 215, 7); /* Darker Yellow for Hover */
+
+    /* Text Colors */
+    --text-color-primary: rgb(255, 255, 255); /* White */
+    --text-color-secondary: rgb(170, 170, 170); /* Gray for placeholders/labels */
+
+    /* Other */
+    --background-color-light: rgb(255, 255, 255); /* White for specific elements */
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ----- BASE ----- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ----- SMOOTH SCROLL ----- */
+html{
+    scroll-behavior: smooth;
+}
+
+/* ----- CHANGE THE SCROLL BAR DESIGN ----- */
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 25px;
+}
+::-webkit-scrollbar-track{
+    background: #2a2a2a;
+}
+::-webkit-scrollbar-thumb{
+    background: var(--primary-color);
+    border-radius: 30px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: var(--primary-color-hover);
+}
+
+
+/* ---##-- REUSABLE CSS --##--- */
+
+/* ----- GLOBAL BUTTON DESIGN ----- */
+.btn{
+    font-weight: 500;
+    padding: 12px 20px;
+    background: var(--primary-color);
+    color: var(--body-color); /* Black text on yellow button */
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s;
+    font-size: 15px;
+}
+.btn>i{
+    margin-left: 10px;
+}
+.btn:hover{
+    background: var(--primary-color-hover);
+    color: var(--body-color);
+}
+
+/* ----- GLOBAL ICONS DESIGN ----- */
+i{
+    font-size: 16px;
+}
+
+/* ------- BASE -------- */
+body{
+    background: var(--body-color);
+}
+.container{
+    width: 100%;
+    position: relative;
+}
+
+/* ----- NAVIGATION BAR ----- */
+nav{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 90px;
+    line-height: 90px;
+    background: var(--body-color);
+    padding-inline: 9vw;
+    transition: .3s;
+    z-index: 100;
+}
+.nav-logo{
+    position: relative;
+}
+.nav-name{
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--text-color-primary);
+}
+.nav-menu, .nav_menu_list{
+    display: flex;
+}
+.nav-menu .nav_list{
+    list-style: none;
+    position: relative;
+}
+.nav-link{
+    text-decoration: none;
+    color: var(--text-color-primary);
+    font-weight: 500;
+    padding-inline: 15px;
+    margin-inline: 20px;
+}
+.nav-menu-btn{
+    display: none;
+}
+.nav-menu-btn i{
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--text-color-primary);
+}
+.active-link{
+    position: relative;
+    color: var(--primary-color);
+    transition: .3;
+}
+.active-link::after{
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translate(-50%, -50%);
+    width: 5px;
+    height: 5px;
+    background: var(--primary-color);
+    border-radius: 50%;
+}
+
+
+/* ----- WRAPPER DESIGN ----- */
+.wrapper{
+    padding-inline: 10vw;
+}
+
+/* ----- FEATURED BOX ----- */
+.featured-box{
+    position: relative;
+    display: flex;
+    height: 100vh;
+    min-height: 700px;
+    align-items: center;
+}
+
+/* ----- FEATURED TEXT BOX ----- */
+.featured-text{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    padding-right: 20px;
+}
+.featured-text-card span{
+    background: var(--primary-color);
+    color: var(--body-color);
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+.featured-name{
+    font-size: 50px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-block: 20px;
+}
+.typedText{
+    text-transform: capitalize;
+    color: var(--text-color-primary);
+}
+.featured-text-info{
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: var(--text-color-primary);
+}
+.featured-text-btn{
+    display: flex;
+    gap: 20px;
+}
+.social_icons{
+    display: flex;
+    margin-top: 3em;
+    gap: 30px;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    background-color: var(--body-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    transition: .3s;
+}
+.icon:hover{
+    background-color: var(--primary-color);
+    color: var(--body-color);
+}
+.icon a {
+    color: inherit;
+}
+
+/* ----- FEATURED IMAGE BOX ----- */
+.featured-image{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    width: 50%;
+}
+.image{
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.scroll-btn{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    gap: 5px;
+    text-decoration: none;
+    color: var(--body-color);
+    background: var(--primary-color);
+    border-radius: 30px;
+    box-shadow: 0 2px 5px 0 var(--shadow-color);
+}
+.scroll-btn i{
+    font-size: 20px;
+}
+
+/* ----- MAIN BOX ----- */
+.section{
+    padding-block: 5em;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 50px;
+}
+.col{
+    display: flex;
+    width: 50%;
+    transition: transform 0.3s ease;
+}
+
+.col:hover {
+    transform: translateY(-10px);
+}
+
+/* -- ## --- RESUABLE CSS -- ## -- */
+.top-header{
+    text-align: center;
+    margin-bottom: 5em;
+}
+.top-header h1{
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+.top-header span{
+    color: var(--text-color-secondary);
+}
+h3{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* ----- ABOUT INFO ----- */
+.about-info{
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 20px;
+    width: 100%;
+    background: var(--body-color);
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 5px 15px rgba(243, 239, 8, 0.1);
+    border-radius: 20px;
+}
+.about-info p{
+    text-align: center;
+    font-size: 15px;
+    color: var(--text-color-primary);
+}
+
+/* ----- ABOUT / SKILLS BOX ----- */
+.skills-box{
+    margin: 10px;
+}
+.skills-header{
+    margin-bottom: 30px;
+}
+.skills-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.skills-list span{
+    font-size: 14px;
+    background: var(--primary-color);
+    color: var(--body-color);
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* ----- PROJECTS BOX ----- */
+.project-container{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.project-box{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 30%;
+    height: 250px;
+    background: var(--body-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(243, 239, 8, 0.1);
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+/* Set up content elements for z-index stacking and color transition */
+.project-box > i, .project-box h3, .project-box label {
+    position: relative;
+    z-index: 2;
+    transition: color 0.4s ease;
+}
+
+.project-box > i{
+    font-size: 50px;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+.project-box label{
+    font-size: 15px;
+    color: var(--text-color-secondary);
+}
+
+/* The sliding overlay */
+.project-box::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-color);
+    top: 100%; /* Start below the box */
+    left: 0;
+    z-index: 1;
+    transition: top 0.4s ease;
+}
+
+/* Hover effects */
+.project-box:hover {
+    transform: translateY(-10px);
+}
+
+.project-box:hover::after {
+    top: 0; /* Slide overlay into view */
+}
+
+/* Change text color on hover to be visible on the overlay */
+.project-box:hover > i,
+.project-box:hover h3,
+.project-box:hover label {
+    color: var(--body-color);
+}
+
+
+/* ----- CONTACT BOX ----- */
+.contact-info{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 30px;
+    width: 100%;
+    height: 315px;
+    background: var(--primary-color);
+    border-radius: 10px;
+    box-shadow: 1px 8px 10px 2px var(--shadow-color);
+    overflow: hidden;
+}
+.contact-info>h2{
+    color: var(--body-color);
+    margin-bottom: 20px;
+}
+.contact-info>p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--body-color);
+    margin-block: 5px;
+}
+.contact-info p>i{
+    font-size: 18px;
+}
+
+/* ----- CONTACT FORM ----- */
+.form-control{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+.form-inputs{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+.input-field, textarea{
+    width: 100%;
+    height: 55px;
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    padding-inline: 20px;
+    outline: none;
+    color: var(--text-color-primary);
+    font-family: 'Poppins', sans-serif;
+}
+.input-field::placeholder, textarea::placeholder {
+    color: var(--text-color-secondary);
+}
+.input-field:focus, textarea:focus {
+    box-shadow: 0 0 10px rgba(243, 239, 8, 0.5);
+}
+textarea{
+    height: 145px; /* Adjusted height */
+    padding-top: 15px;
+    resize: none;
+}
+.form-button>.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.form-button i{
+    font-size: 18px;
+    rotate: -45deg;
+}
+
+/* ----- FOOTER BOX ----- */
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 20px;
+    background: var(--body-color); /* Corrected background */
+    border-top: 1px solid var(--primary-color);
+    padding-block: 30px 40px;
+}
+.top-footer p{
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--text-color-primary); /* Corrected color */
+}
+.middle-footer .footer-menu{
+    display: flex;
+}
+.footer_menu_list{
+    list-style: none;
+}
+.footer_menu_list a{
+    text-decoration: none;
+    color: var(--text-color-primary); /* Corrected color */
+    font-weight: 500;
+    margin-inline: 20px;
+    transition: .3s;
+}
+.footer_menu_list a:hover {
+    color: var(--primary-color);
+}
+.footer-social-icons{
+    display: flex;
+    gap: 30px;
+}
+.bottom-footer{
+    font-size: 14px;
+    margin-top: 10px;
+    color: var(--text-color-secondary); /* Corrected color */
+}
+.bottom-footer a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+
+/* ----- MEDIA QUERIES (RESPONSIVE DESIGN) ----- */
+@media only screen and (max-width: 1024px){
+    .featured-text{
+        padding: 0;
+    }
+    .image, .image img{
+        width: 320px;
+        height: 320px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .nav-button{
+        display: none;
+    }
+    .nav-menu.responsive{
+        left: 0;
+    }
+    .nav-menu{
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: var(--body-color);
+        backdrop-filter: blur(20px);
+        width: 100%;
+        min-height: 450px;
+        height: 90vh;
+        transition: .3s;
+    }
+    .nav_menu_list{
+        flex-direction: column;
+    }
+    .nav-menu-btn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .featured-box{
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding-top: 100px;
+    }
+    .featured-text{
+        width: 100%;
+        order: 2;
+        text-align: center;
+        padding-right: 0;
+    }
+    .social_icons {
+        justify-content: center;
+    }
+    .featured-image{
+        order: 1;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+    .image, .image img{
+        width: 200px;
+        height: 200px;
+    }
+    .row{
+        flex-direction: column;
+        gap: 50px;
+    }
+    .col{
+        width: 100%;
+    }
+    .project-container{
+        justify-content: center;
+    }
+    .project-box{
+        width: 80%;
+    }
+}
+
+@media only screen and (max-width: 540px){
+    .featured-name{
+        font-size: 40px;
+    }
+    .project-box{
+        width: 100%;
+    }
+    .form-inputs{
+        flex-direction: column;
+    }
+    .input-field{
+        width: 100%;
+    }
+}
